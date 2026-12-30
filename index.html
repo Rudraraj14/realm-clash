@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Realm Clash</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <canvas id="game" width="1280" height="720" aria-label="Realm Clash fighting game"></canvas>
+
+      <section id="startScreen" class="overlay">
+        <div class="title-wrap">
+          <p class="eyebrow">THE LAST CIRCLE</p>
+          <h1>REALM <span>CLASH</span></h1>
+        </div>
+
+        <div class="versus">
+          <article class="fighter-card flame">
+            <div class="portrait">
+              <div class="horns"></div>
+              <div class="face"><i></i></div>
+              <div class="shoulders"></div>
+            </div>
+            <h2>PYRA</h2>
+            <p>THE ASHEN</p>
+          </article>
+
+          <div class="vs">VS</div>
+
+          <article class="fighter-card frost">
+            <div class="portrait">
+              <div class="helm"></div>
+              <div class="face"><i></i></div>
+              <div class="shoulders"></div>
+            </div>
+            <h2>THAEL</h2>
+            <p>THE FROSTBORN</p>
+          </article>
+        </div>
+
+        <button id="startButton" class="start-button"><span>ENTER THE ARENA</span></button>
+
+        <div class="controls">
+          <div><strong>PYRA</strong><span>A D Move · W Jump · F Strike · G Burst</span></div>
+          <div><strong>THAEL</strong><span>← → Move · ↑ Jump · K Strike · L Burst</span></div>
+        </div>
+      </section>
+
+      <button id="pauseButton" class="pause-button" aria-label="Pause">Ⅱ</button>
+      <div id="pauseScreen" class="overlay pause-overlay hidden">
+        <h2>PAUSED</h2>
+        <button id="resumeButton" class="start-button"><span>RESUME</span></button>
+        <button id="restartButton" class="secondary-button">RESTART MATCH</button>
+      </div>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
